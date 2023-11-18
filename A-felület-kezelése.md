@@ -6,8 +6,8 @@
 
 A program indítása után a főképernyő fogad minket 
 A felső menüsávban érhetőek el a fájl fül alatt:
-* Névjegy - Itt találhatóak meg a készítők, illetve a lényegesebb információk
-* Projektről - Ez a fül mutatja be a feladatkiosztást, illetve itt szerepel a licensz is.
+* Névjegy - Itt találhatóak meg a készítők, illetve a lényegesebb információk illetve itt szerepel a licensz is.
+* Projektről - Ez a fül mutatja be a feladatkiosztást, illetve a felhasznált modulokat
 * Kilépés - A program bezárása
 A felső menüsávban érhetőek el az ablak fül alatt:
 * Visszaállítás - Középrehelyezi az ablakot, illetve visszaállítja az eredeti méretét
