@@ -9,8 +9,10 @@ A felső menüsávban érhetőek el a fájl fül alatt:
 * Névjegy - Itt találhatóak meg a készítők, illetve a lényegesebb információk illetve itt szerepel a licensz is.
 * Projektről - Ez a fül mutatja be a feladatkiosztást, illetve a felhasznált modulokat
 * Kilépés - A program bezárása
+
 A felső menüsávban érhetőek el az ablak fül alatt:
 * Visszaállítás - Középrehelyezi az ablakot, illetve visszaállítja az eredeti méretét
+
 A felső menüsávban érhetőek el a Művelet fül alatt:
 * Összesített átlagdiagram - Itt érhető el az évekre lebontott összesített diagram, a diagram csak az átlagot tartalmazza összesítve.
 * Diagram elemzése - Megjeleníti egy külön ablakban az adott grafikon statisztikai mutatóit
