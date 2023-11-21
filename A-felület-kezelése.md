@@ -22,7 +22,7 @@ A felső menüsávban érhetőek el a Művelet fül alatt:
 <img width="321" alt="image" src="https://github.com/NemodaMark/kozuti-Gepjarmuvek/assets/123383784/4efed2d8-1d05-4602-8985-2a69230893d1">
 
 
-A verzió fül önállóan jeleníti meg a verziót, nem lehet rákattintani!
+**A verzió fül önállóan jeleníti meg a verziót, nem lehet rákattintani!**
 
 Az alsó menüsáv:
 * Ház szimbólum - A grafikont visszaállítja a kiindulási helyzetbe
